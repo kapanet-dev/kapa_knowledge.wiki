@@ -1,4 +1,4 @@
-[학습 허브](https://kapanet-dev.github.io/) · [MCP 설치](https://kapanet-dev.github.io/kapa_mcp/) · [자료 안내](https://kapanet-dev.github.io/resources/)
+[허브 홈](https://kapanet-dev.github.io/) · [MCP 설치](https://kapanet-dev.github.io/kapa_mcp/) · [자료 안내](https://kapanet-dev.github.io/resources/)
 
 > **이 위키와 정식 문서의 구분** — 정식 문서·절차는 [저장소 문서](https://github.com/kapanet-dev/kapa_knowledge#readme)가 기준입니다. 이 위키는 자주 묻는 질문·문제 해결·사용 사례처럼 자주 바뀌는 글을 모읍니다. 둘이 다르면 정식 문서를 따르고 이슈로 알려 주세요.
 
@@ -16,4 +16,4 @@
 
 ## 법령 판본과 통계 분류
 
-구 지적법 문항을 공간정보법 계열로 검색하거나 집계하더라도, 답안 근거에는 해당 시점의 법령 판본과 적용 조건을 기록하세요. 문항을 현행법으로 수정했는지는 개정 이력에서 따로 확인합니다. 기출문제와 자료는 상단 학습 허브에서 확인하세요.
+구 지적법 문항을 공간정보법 계열로 검색하거나 집계하더라도, 답안 근거에는 해당 시점의 법령 판본과 적용 조건을 기록하세요. 문항을 현행법으로 수정했는지는 개정 이력에서 따로 확인합니다. 기출문제와 자료는 상단의 허브 홈에서 확인하세요.
